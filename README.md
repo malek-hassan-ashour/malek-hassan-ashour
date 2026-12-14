@@ -1,3 +1,5 @@
+<img src="banner.png" alt="Malek Hassan, Android developer" width="100%">
+
 # Malek Hassan
 
 **Android developer.** I build native Android apps with Kotlin and Jetpack Compose, and I take on other stacks when a project calls for them.
