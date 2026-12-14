@@ -1,16 +1,21 @@
-## Hi there 👋
+# Malek Hassan
 
-<!--
-**malek-hassan-ashour/malek-hassan-ashour** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Android developer.** I build native Android apps with Kotlin and Jetpack Compose, and I take on other stacks when a project calls for them.
 
-Here are some ideas to get you started:
+### What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[DROP](https://github.com/malek-hassan-ashour/Drop)** is a native Android downloader. It pulls video and audio through yt-dlp, FFmpeg and aria2c, and ships with a built-in Media3 player, scheduled downloads and an in-app updater.
+
+### Toolbox
+
+Kotlin · Jetpack Compose · Coroutines · Room · Media3 · Gradle · GitHub Actions · Fastlane
+
+### On device
+
+yt-dlp · FFmpeg · aria2c
+
+### Links
+
+[drop-website-one.vercel.app](https://drop-website-one.vercel.app/)
+
+Open an issue on the DROP repo if you want to talk Android.
